@@ -1,8 +1,4 @@
-User-agent: Baiduspider
-
-Sitemap: https://startea.xyz/baidusitemap.xml
-
 User-agent: *
-Disallow:
+Allow: /
 
-Sitemap: https://startea.xyz/sitemap.xml
+Sitemap: https://aura1n.github.io/sitemap-index.xml
