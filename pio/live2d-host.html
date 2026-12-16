@@ -13,6 +13,8 @@
   var activeConfigKey = '';
   var loadingConfigKey = '';
   var widgetLoaded = false;
+  var modelCount = 1;
+  var currentModelIndex = 0;
   var baseContentHeight = 500;
   var lastContentHeight = 500;
   var floatingContentPadding = 12;
@@ -22,6 +24,13 @@
   var menuActions = {
     home: function() { parent.postMessage({ type: 'l2d-action', action: 'home' }, '*'); },
     scrollToTop: function() { parent.postMessage({ type: 'l2d-action', action: 'scrollToTop' }, '*'); },
+    roam: function() { parent.postMessage({ type: 'l2d-action', action: 'roam' }, '*'); },
+    music: function() { parent.postMessage({ type: 'l2d-action', action: 'music' }, '*'); },
+    switchModel: function() {
+      if (!widgetInstance || modelCount <= 1) return;
+      currentModelIndex = (currentModelIndex + 1) % modelCount;
+      widgetInstance.switchModel(currentModelIndex);
+    },
     sleep: function(w) { w.sleep(); },
   };
 
@@ -119,6 +128,9 @@
     if (widgetInstance) {
       destroyWidget();
     }
+
+    modelCount = Array.isArray(config.model) ? config.model.length : 1;
+    currentModelIndex = 0;
 
     if (config.menus && config.menus.items) {
       config.menus.items = config.menus.items.map(function(item) {
