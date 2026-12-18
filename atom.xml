@@ -5,7 +5,25 @@
   <link href="https://aura1n.github.io/" rel="alternate" type="text/html"/>
   <link href="https://aura1n.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://aura1n.github.io/</id>
-  <updated>2026-07-10T15:43:45.795Z</updated>
+  <updated>2026-12-18T12:30:29.000Z</updated>
+  <entry>
+    <title>这一学期终于要结束了</title>
+    <link href="https://aura1n.github.io/posts/660445199/" rel="alternate" type="text/html"/>
+    <id>https://aura1n.github.io/posts/660445199/</id>
+    <published>2026-12-18T11:18:00.000Z</published>
+    <updated>2026-12-18T12:30:29.000Z</updated>
+    <summary>说起来，最近还有一件比较现实的事情：期末周终于要来了。好消息是这学期没有笔试考试，坏消息是取而代之的是一大堆小组作业。简单来说，就是分组、做 PPT、写报告，然后上台讲解。</summary>
+    <content type="html"><![CDATA[<p>说起来，最近还有一件比较现实的事情：期末周终于要来了。好消息是这学期没有笔试考试，坏消息是取而代之的是一大堆小组作业。简单来说，就是分组、做 PPT、写报告，然后上台讲解。</p>
+<p>现在倒是突然有点疑问了，在 AI 已经发展到这种程度的情况下，为什么还要做这么多 PPT 报告呢？很多资料整理、内容归纳甚至演示文稿的制作，AI 都已经能够完成得相当不错了。当然，我也明白学校有自己的教学安排，做报告本身也有锻炼表达和协作的意义。不过每次想到还要和不同的人协调时间、分配任务，然后一起折腾 PPT，就感觉有点头大。</p>
+<p>算了，反正还有半个多月就结束了，再忍一忍吧 &gt; _ &lt;</p>
+<p>另外，最近让我对 AI 的能力又有了新的认识。之前一直觉得 AI 能帮忙写代码、生成网页已经很强了，但最近我又让它帮我重新设计了博客主题，并且进一步把博客和 Obsidian 接了起来。现在我可以直接在 Obsidian 里写文章，整理好内容之后，一键发布到自己的博客。</p>
+<p>以前在大一的时候上计算机课，我还在上b站看教程视频、看源码、分析原理，然后做博客也是在网上搜一大堆的教程，而现在AI直接完成大部分的工作，减少了大量的学习时间，甚至根据我的想法给我的博客做定制化。现在只需要把自己的想法和需求告诉 AI，它就能帮我完成相当一部分工作。</p>
+<p>我现在越来越喜欢这种感觉：脑子里突然冒出一个想法，然后试着把它描述出来，再用 AI 一起把它变成真正能用的东西。</p>
+<p>以前总觉得自己有很多想做的东西，却总是被技术能力和时间限制住。现在这些限制正在慢慢发生变化。</p>
+<p>或许这也是最近我越来越喜欢折腾各种东西的原因吧。</p>]]></content>
+    <author><name>小豆芽</name></author>
+    <category term="科技"/>
+  </entry>
   <entry>
     <title>初识 Solresol——一种可以演奏的语言</title>
     <link href="https://aura1n.github.io/posts/763779510/" rel="alternate" type="text/html"/>
