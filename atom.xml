@@ -5,7 +5,21 @@
   <link href="https://aura1n.github.io/" rel="alternate" type="text/html"/>
   <link href="https://aura1n.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://aura1n.github.io/</id>
-  <updated>2026-12-19T06:59:13.000Z</updated>
+  <updated>2026-12-25T13:35:33.000Z</updated>
+  <entry>
+    <title>AI 能否打破各平台之间的壁垒</title>
+    <link href="https://aura1n.github.io/posts/2849902833/" rel="alternate" type="text/html"/>
+    <id>https://aura1n.github.io/posts/2849902833/</id>
+    <published>2026-12-25T13:00:00.000Z</published>
+    <updated>2026-12-25T13:35:33.000Z</updated>
+    <summary>如今国内互联网企业似乎特别喜欢把用户、内容和服务留在自己的平台内部，一个接一个地形成封闭的生态。网页端不好好维护，动不动就要求登录，看个东西还要强行让你下载 APP。有时候我只是想看别人分享</summary>
+    <content type="html"><![CDATA[<p>如今国内互联网企业似乎特别喜欢把用户、内容和服务留在自己的平台内部，一个接一个地形成封闭的生态。网页端不好好维护，动不动就要求登录，看个东西还要强行让你下载 APP。有时候我只是想看别人分享给我的一篇文章或者一个视频，结果还得专门下载一个软件，实在是很难理解。</p>
+<p>现在又发现，几乎每个平台都在搭建自己的 AI。原本的软件就已经够臃肿了，现在还要往里面塞一个 AI 进去。有些软件本身就没有多少 AI 技术积累，接入的 AI 功能也是中看不中用，用了几次之后就再也没有打开过。</p>
+<p>为什么不能开放接口，让用户自己选择的 Agent 去读取、分析和操作这些内容呢？音乐软件就好好做音乐，视频软件就好好做视频，每个平台专注于自己擅长的领域，再通过开放的接口让这些软件之间能够相互协作。搞得现在每个 APP 什么都有，什么都做，最后什么都做不好。假如以后每个平台都有自己的 AI，并且这些 AI 只能访问自己平台内部的数据，那我们岂不是又要经历一遍移动互联网的发展过程？以前是为了获取不同的内容而下载十几个 APP，以后可能是为了处理不同的事情而使用十几个 AI。折腾了半天，平台之间的壁垒依然存在。</p>
+<p>那么AI 的出现能否重新推动互联网走向开放，让未来的软件能够更加专注于自身的价值。</p>]]></content>
+    <author><name>小豆芽</name></author>
+    <category term="科技"/>
+  </entry>
   <entry>
     <title>为了隔音吧</title>
     <link href="https://aura1n.github.io/posts/3723721562/" rel="alternate" type="text/html"/>
