@@ -5,7 +5,19 @@
   <link href="https://aura1n.github.io/" rel="alternate" type="text/html"/>
   <link href="https://aura1n.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://aura1n.github.io/</id>
-  <updated>2027-01-01T12:34:34.000Z</updated>
+  <updated>2027-01-02T10:39:09.452Z</updated>
+  <entry>
+    <title>给自己打通了手机发布博客</title>
+    <link href="https://aura1n.github.io/posts/1291430098/" rel="alternate" type="text/html"/>
+    <id>https://aura1n.github.io/posts/1291430098/</id>
+    <published>2027-01-02T10:34:27.579Z</published>
+    <updated>2027-01-02T10:39:09.452Z</updated>
+    <summary>借助ai的力量，我尝试让手机也可以发布博客，这样对于我来说更加方便了，这下不用打开电脑写字了，自己轻轻松松也能随时记录了。</summary>
+    <content type="html"><![CDATA[<p>借助ai的力量，我尝试让手机也可以发布博客，这样对于我来说更加方便了，这下不用打开电脑写字了，自己轻轻松松也能随时记录了。
+如果你能看看到这篇文章，说明我成功哩！</p>]]></content>
+    <author><name>小豆芽</name></author>
+    <category term="生活"/>
+  </entry>
   <entry>
     <title>新年快乐</title>
     <link href="https://aura1n.github.io/posts/2410390495/" rel="alternate" type="text/html"/>
